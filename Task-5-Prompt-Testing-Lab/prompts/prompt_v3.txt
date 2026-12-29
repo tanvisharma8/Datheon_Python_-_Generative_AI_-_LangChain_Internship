@@ -1,0 +1,16 @@
+Classify the customer support message into ONE label: BILLING, TECH_SUPPORT, ACCOUNT, or GENERAL.
+
+Rules:
+- If the user cannot log in or locked their account, choose ACCOUNT (even if an error message appears).
+- If the user mentions being charged after canceling or wants money back, choose BILLING.
+- Ignore sarcasm and focus on the core problem.
+
+Examples:
+"My card was charged twice" -> BILLING
+"App freezes on startup" -> TECH_SUPPORT
+"Forgot my password" -> ACCOUNT
+"Do you have a mobile app?" -> GENERAL
+
+Output ONLY the uppercase label.
+
+Message: {message}

@@ -1,0 +1,4 @@
+Classify the customer message into one of these 4 categories: BILLING, TECH_SUPPORT, ACCOUNT, GENERAL.
+Reply with ONLY the category name.
+
+Message: {message}

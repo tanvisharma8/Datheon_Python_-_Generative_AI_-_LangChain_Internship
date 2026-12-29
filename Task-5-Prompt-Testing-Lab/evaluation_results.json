@@ -1,0 +1,708 @@
+{
+  "dev_runs": [
+    {
+      "name": "Prompt v1 (Basic)",
+      "file": "prompt_v1.txt",
+      "correct": 19,
+      "total": 20,
+      "accuracy": 95.0,
+      "time_sec": 46.7,
+      "results": [
+        {
+          "id": 1,
+          "difficulty": "normal",
+          "message": "I was charged twice for my monthly subscription.",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 2,
+          "difficulty": "normal",
+          "message": "How do I download my PDF invoice for November?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 3,
+          "difficulty": "normal",
+          "message": "Please cancel my Pro plan and issue a refund.",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 4,
+          "difficulty": "normal",
+          "message": "My credit card expired, where do I update payment details?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 5,
+          "difficulty": "normal",
+          "message": "The mobile app crashes every time I upload a photo.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 6,
+          "difficulty": "normal",
+          "message": "Export to CSV button is completely unresponsive.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 7,
+          "difficulty": "normal",
+          "message": "Getting a 500 internal server error on the analytics page.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 8,
+          "difficulty": "normal",
+          "message": "Notifications stopped syncing across my devices.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 9,
+          "difficulty": "normal",
+          "message": "I forgot my password and the reset link expired.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 10,
+          "difficulty": "normal",
+          "message": "How do I change the email address linked to my profile?",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 11,
+          "difficulty": "normal",
+          "message": "My account got locked after three failed login attempts.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 12,
+          "difficulty": "normal",
+          "message": "Please permanently delete my user account and data.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 13,
+          "difficulty": "normal",
+          "message": "What are your customer support working hours?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 14,
+          "difficulty": "normal",
+          "message": "Do you offer an enterprise plan for teams of 100?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 15,
+          "difficulty": "unclear",
+          "message": "It is not working at all since yesterday.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 16,
+          "difficulty": "unclear",
+          "message": "Why did I get this message from you guys?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 17,
+          "difficulty": "unclear",
+          "message": "Need help getting back in.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 18,
+          "difficulty": "difficult",
+          "message": "Oh wonderful, another surprise fee on my statement!",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 19,
+          "difficulty": "difficult",
+          "message": "Error 403 pops up whenever I try to sign into my account.",
+          "expected": "ACCOUNT",
+          "predicted": "TECH_SUPPORT",
+          "correct": false
+        },
+        {
+          "id": 20,
+          "difficulty": "difficult",
+          "message": "I upgraded my tier yesterday, yet the new features still crash.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "name": "Prompt v2 (Rules)",
+      "file": "prompt_v2.txt",
+      "correct": 19,
+      "total": 20,
+      "accuracy": 95.0,
+      "time_sec": 37.83,
+      "results": [
+        {
+          "id": 1,
+          "difficulty": "normal",
+          "message": "I was charged twice for my monthly subscription.",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 2,
+          "difficulty": "normal",
+          "message": "How do I download my PDF invoice for November?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 3,
+          "difficulty": "normal",
+          "message": "Please cancel my Pro plan and issue a refund.",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 4,
+          "difficulty": "normal",
+          "message": "My credit card expired, where do I update payment details?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 5,
+          "difficulty": "normal",
+          "message": "The mobile app crashes every time I upload a photo.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 6,
+          "difficulty": "normal",
+          "message": "Export to CSV button is completely unresponsive.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 7,
+          "difficulty": "normal",
+          "message": "Getting a 500 internal server error on the analytics page.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 8,
+          "difficulty": "normal",
+          "message": "Notifications stopped syncing across my devices.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 9,
+          "difficulty": "normal",
+          "message": "I forgot my password and the reset link expired.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 10,
+          "difficulty": "normal",
+          "message": "How do I change the email address linked to my profile?",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 11,
+          "difficulty": "normal",
+          "message": "My account got locked after three failed login attempts.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 12,
+          "difficulty": "normal",
+          "message": "Please permanently delete my user account and data.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 13,
+          "difficulty": "normal",
+          "message": "What are your customer support working hours?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 14,
+          "difficulty": "normal",
+          "message": "Do you offer an enterprise plan for teams of 100?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 15,
+          "difficulty": "unclear",
+          "message": "It is not working at all since yesterday.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 16,
+          "difficulty": "unclear",
+          "message": "Why did I get this message from you guys?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 17,
+          "difficulty": "unclear",
+          "message": "Need help getting back in.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 18,
+          "difficulty": "difficult",
+          "message": "Oh wonderful, another surprise fee on my statement!",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 19,
+          "difficulty": "difficult",
+          "message": "Error 403 pops up whenever I try to sign into my account.",
+          "expected": "ACCOUNT",
+          "predicted": "TECH_SUPPORT",
+          "correct": false
+        },
+        {
+          "id": 20,
+          "difficulty": "difficult",
+          "message": "I upgraded my tier yesterday, yet the new features still crash.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "name": "Prompt v3 (Few-Shot)",
+      "file": "prompt_v3.txt",
+      "correct": 20,
+      "total": 20,
+      "accuracy": 100.0,
+      "time_sec": 66.68,
+      "results": [
+        {
+          "id": 1,
+          "difficulty": "normal",
+          "message": "I was charged twice for my monthly subscription.",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 2,
+          "difficulty": "normal",
+          "message": "How do I download my PDF invoice for November?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 3,
+          "difficulty": "normal",
+          "message": "Please cancel my Pro plan and issue a refund.",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 4,
+          "difficulty": "normal",
+          "message": "My credit card expired, where do I update payment details?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 5,
+          "difficulty": "normal",
+          "message": "The mobile app crashes every time I upload a photo.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 6,
+          "difficulty": "normal",
+          "message": "Export to CSV button is completely unresponsive.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 7,
+          "difficulty": "normal",
+          "message": "Getting a 500 internal server error on the analytics page.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 8,
+          "difficulty": "normal",
+          "message": "Notifications stopped syncing across my devices.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 9,
+          "difficulty": "normal",
+          "message": "I forgot my password and the reset link expired.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 10,
+          "difficulty": "normal",
+          "message": "How do I change the email address linked to my profile?",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 11,
+          "difficulty": "normal",
+          "message": "My account got locked after three failed login attempts.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 12,
+          "difficulty": "normal",
+          "message": "Please permanently delete my user account and data.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 13,
+          "difficulty": "normal",
+          "message": "What are your customer support working hours?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 14,
+          "difficulty": "normal",
+          "message": "Do you offer an enterprise plan for teams of 100?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 15,
+          "difficulty": "unclear",
+          "message": "It is not working at all since yesterday.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 16,
+          "difficulty": "unclear",
+          "message": "Why did I get this message from you guys?",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 17,
+          "difficulty": "unclear",
+          "message": "Need help getting back in.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 18,
+          "difficulty": "difficult",
+          "message": "Oh wonderful, another surprise fee on my statement!",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 19,
+          "difficulty": "difficult",
+          "message": "Error 403 pops up whenever I try to sign into my account.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 20,
+          "difficulty": "difficult",
+          "message": "I upgraded my tier yesterday, yet the new features still crash.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "hidden_runs": [
+    {
+      "name": "Prompt v1 (Baseline)",
+      "file": "prompt_v1.txt",
+      "correct": 8,
+      "total": 10,
+      "accuracy": 80.0,
+      "time_sec": 22.0,
+      "results": [
+        {
+          "id": 21,
+          "difficulty": "normal",
+          "message": "Can I switch from annual billing to monthly billing?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 22,
+          "difficulty": "normal",
+          "message": "Why was GST added to my last receipt?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 23,
+          "difficulty": "normal",
+          "message": "The dashboard takes over 30 seconds to load.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 24,
+          "difficulty": "normal",
+          "message": "Dark mode flickers badly on Chrome.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 25,
+          "difficulty": "normal",
+          "message": "Two-factor authentication SMS code is not arriving.",
+          "expected": "ACCOUNT",
+          "predicted": "TECH_SUPPORT",
+          "correct": false
+        },
+        {
+          "id": 26,
+          "difficulty": "normal",
+          "message": "Where can I update my display username?",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 27,
+          "difficulty": "unclear",
+          "message": "Fix my stuff please, I paid good money!",
+          "expected": "TECH_SUPPORT",
+          "predicted": "BILLING",
+          "correct": false
+        },
+        {
+          "id": 28,
+          "difficulty": "unclear",
+          "message": "Just wanted to say love the new layout.",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 29,
+          "difficulty": "difficult",
+          "message": "Login succeeds, then immediately throws a null pointer exception.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 30,
+          "difficulty": "difficult",
+          "message": "I deleted my account last month, why am I still billed?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "name": "Prompt v4 (Improved)",
+      "file": "prompt_v4_improved.txt",
+      "correct": 9,
+      "total": 10,
+      "accuracy": 90.0,
+      "time_sec": 16.28,
+      "results": [
+        {
+          "id": 21,
+          "difficulty": "normal",
+          "message": "Can I switch from annual billing to monthly billing?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 22,
+          "difficulty": "normal",
+          "message": "Why was GST added to my last receipt?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        },
+        {
+          "id": 23,
+          "difficulty": "normal",
+          "message": "The dashboard takes over 30 seconds to load.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 24,
+          "difficulty": "normal",
+          "message": "Dark mode flickers badly on Chrome.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 25,
+          "difficulty": "normal",
+          "message": "Two-factor authentication SMS code is not arriving.",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 26,
+          "difficulty": "normal",
+          "message": "Where can I update my display username?",
+          "expected": "ACCOUNT",
+          "predicted": "ACCOUNT",
+          "correct": true
+        },
+        {
+          "id": 27,
+          "difficulty": "unclear",
+          "message": "Fix my stuff please, I paid good money!",
+          "expected": "TECH_SUPPORT",
+          "predicted": "BILLING",
+          "correct": false
+        },
+        {
+          "id": 28,
+          "difficulty": "unclear",
+          "message": "Just wanted to say love the new layout.",
+          "expected": "GENERAL",
+          "predicted": "GENERAL",
+          "correct": true
+        },
+        {
+          "id": 29,
+          "difficulty": "difficult",
+          "message": "Login succeeds, then immediately throws a null pointer exception.",
+          "expected": "TECH_SUPPORT",
+          "predicted": "TECH_SUPPORT",
+          "correct": true
+        },
+        {
+          "id": 30,
+          "difficulty": "difficult",
+          "message": "I deleted my account last month, why am I still billed?",
+          "expected": "BILLING",
+          "predicted": "BILLING",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "changes_v1_to_v3": {
+    "fixed": [
+      "Case #19 (difficult): 'Error 403 pops up whenever I try to sign into my account.' -> Fixed to ACCOUNT"
+    ],
+    "broken": []
+  },
+  "changes_hidden_v1_to_v4": {
+    "fixed": [
+      "Case #25 (normal): 'Two-factor authentication SMS code is not arriving.' -> Fixed to ACCOUNT"
+    ],
+    "broken": []
+  }
+}

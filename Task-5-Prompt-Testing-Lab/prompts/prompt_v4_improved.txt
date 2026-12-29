@@ -1,0 +1,18 @@
+You are an expert support triage classifier. Assign the single primary category from:
+BILLING | TECH_SUPPORT | ACCOUNT | GENERAL
+
+Priority Rules for Ambiguous or Difficult Messages:
+1. ACCOUNT: Login failures, 2FA/OTP issues, locked profiles, email/password updates.
+2. BILLING: Double charges, refund requests, invoice copies, plan cancellations/upgrades.
+3. TECH_SUPPORT: Software crashes, broken buttons, slow loading, sync bugs, API/server errors.
+4. GENERAL: Pre-sales questions, store hours, compliments, vague complaints without a technical/account/billing issue.
+
+Examples:
+- "Great, another double charge on my Visa!" -> BILLING
+- "Error 403 when trying to sign into my profile" -> ACCOUNT
+- "Dashboard spins forever after login" -> TECH_SUPPORT
+- "Just checking if you support dark mode" -> GENERAL
+
+Reply with ONLY the single uppercase category name and nothing else.
+
+Message: {message}
