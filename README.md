@@ -1,86 +1,58 @@
-\# Structured LLM Prompt Pipeline \& JSON Extractor
+
+
+1\. Task 1: Structured LLM Prompt Pipeline \& JSON Extractor
 
 
 
-A Python-based data extraction pipeline that transforms unstructured, messy text documents (such as invoice emails and billing summaries) into strictly validated JSON schemas using the \*\*Google Gemini API\*\* (`google-genai`) and \*\*Pydantic\*\*.
+• Objective: Convert messy, unstructured billing emails and invoice texts into strictly validated, type-safe JSON objects.
+
+• Key Techniques:
+
+&#x09;• Parameterized Few-Shot Prompting: Dynamically injects raw documents into a structured prompt template with standardized date-formatting rules (YYYY-MM-DD).
+
+&#x09;• Native Schema Enforcement: Constrains Gemini's output using Pydantic's response\_schema (Invoice and nested LineItem models) and validates responses via model\_validate\_json().
+
+&#x09;• Batch Export: Processes multiple unstructured documents and writes clean JSON output to output.json.
 
 
 
-\---
+2\. Task 5: Prompt Testing Lab (AI Evaluation)
 
 
 
-\## Overview
+• Objective: Quantitatively benchmark and iteratively improve prompt accuracy across 30 labeled customer support messages (20 normal, 5 unclear, 5 difficult) across 4 categories (BILLING, TECH\_SUPPORT, ACCOUNT, GENERAL).
+
+• Key Results:
+
+&#x09;• Development Set (20 Cases): Improved accuracy from 95.0% (19/20) on the baseline prompt (v1) to 100.0% (20/20) using edge-case rules and few-shot examples (v3), resolving difficult login error classifications with 0 regressions.
+
+&#x09;• Unseen Hidden Set (10 Cases): Validated prompt\_v4\_improved.txt on 10 held-out test cases, boosting accuracy from 80.0% (8/10) to 90.0% (9/10) while reducing total API response time from 22.00s to 16.28s.
 
 
 
-Unstructured text is difficult to use directly in databases, analytics pipelines, or downstream applications. This project solves that problem by combining:
-
-1\. \*\*Parameterized Prompt Engineering:\*\* Dynamic prompt templates enriched with few-shot examples to standardize formats (such as converting natural-language dates into `YYYY-MM-DD`).
-
-2\. \*\*Native Schema Enforcement:\*\* Passing Pydantic JSON schemas directly to Gemini's `response\_schema` configuration so the model is constrained to return valid JSON.
-
-3\. \*\*Runtime Validation:\*\* Re-validating API responses through Pydantic (`model\_validate\_json`) to guarantee type safety (`str`, `int`, `float`, `bool`, and nested `List` objects) before exporting.
+Tech Stack
 
 
 
-\---
 
 
+Category	Tools \& Libraries
 
-\## Architecture \& Pipeline Flow
+Language
 
+&#x09;Python 3.11
 
+LLM \& SDK
 
-```text
+&#x09;Google Gemini API (gemini-3.5-flash-lite), google-genai
 
-┌──────────────────────────┐
+Data Validation
 
-│ Unstructured Text Inputs │  (Emails, raw billing text, notes)
+&#x09;Pydantic (BaseModel, Field, JSON Schema enforcement)
 
-└────────────┬─────────────┘
+Evaluation \& Testing
 
-&#x20;            │
-
-&#x20;            ▼
-
-┌──────────────────────────┐
-
-│ Parameterized Prompt     │  (System rules + Few-shot example)
-
-│ Template (build\_prompt)  │
-
-└────────────┬─────────────┘
-
-&#x20;            │
-
-&#x20;            ▼
-
-┌──────────────────────────┐
-
-│ Google Gemini API        │  (gemini-3.5-flash-lite + response\_schema)
-
-└────────────┬─────────────┘
-
-&#x20;            │
-
-&#x20;            ▼
-
-┌──────────────────────────┐
-
-│ Pydantic Validation      │  (Invoice \& LineItem type checking)
-
-└────────────┬─────────────┘
-
-&#x20;            │
-
-&#x20;            ▼
-
-┌──────────────────────────┐
-
-│ output.json              │  (Clean, structured JSON array)
-
-└──────────────────────────┘
+&#x09;Custom automated benchmark runner (evaluate.py), JSON diff tracking
 
 
 
