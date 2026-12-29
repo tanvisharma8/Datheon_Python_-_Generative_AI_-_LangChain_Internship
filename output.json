@@ -1,0 +1,42 @@
+[
+  {
+    "invoice_number": "CLOUD-2026-884",
+    "vendor_name": "Apex Cloud Services",
+    "invoice_date": "2026-12-28",
+    "items": [
+      {
+        "description": "Dedicated GPU Nodes",
+        "quantity": 3,
+        "unit_price": 120.5
+      },
+      {
+        "description": "Static IP Add-on",
+        "quantity": 1,
+        "unit_price": 15.0
+      }
+    ],
+    "total_amount": 414.18,
+    "currency": "USD",
+    "tax_included": true
+  },
+  {
+    "invoice_number": "BLR-4410",
+    "vendor_name": "Metro Office Supplies Pvt Ltd",
+    "invoice_date": "2026-11-15",
+    "items": [
+      {
+        "description": "Ergonomic Chairs",
+        "quantity": 10,
+        "unit_price": 4500.0
+      },
+      {
+        "description": "Whiteboards",
+        "quantity": 5,
+        "unit_price": 1200.0
+      }
+    ],
+    "total_amount": 51000.0,
+    "currency": "INR",
+    "tax_included": false
+  }
+]
